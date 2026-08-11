@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departamentos de Guatemala</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="tema-guatemala">
+
+    <main class="container">
+        <div class="app-card">
+            <img src="../img/gua.jpg" alt="Departamentos de Guatemala">
+            
+            <div class="app-content">
+                <h2>Descubre los Departamentos de Guatemala</h2>
+                <p>Selecciona un departamento para conocer sus datos geográficos y culturales.</p>
+
+                <div class="form-group" style="margin-top: 1rem;">
+                    <label for="selectDepto">Seleccione un departamento:</label>
+                    <select id="selectDepto">
+                        <option value="">-- Elija una opción --</option>
+                        <option value="alta_verapaz">Alta Verapaz</option>
+                        <option value="baja_verapaz">Baja Verapaz</option>
+                        <option value="chimaltenango">Chimaltenango</option>
+                        <option value="chiquimula">Chiquimula</option>
+                        <option value="el_progreso">El Progreso</option>
+                        <option value="escuintla">Escuintla</option>
+                        <option value="guatemala">Guatemala</option>
+                        <option value="huehuetenango">Huehuetenango</option>
+                        <option value="izabal">Izabal</option>
+                        <option value="jalapa">Jalapa</option>
+                        <option value="jutiapa">Jutiapa</option>
+                        <option value="peten">Petén</option>
+                        <option value="quetzaltenango">Quetzaltenango</option>
+                        <option value="quiche">Quiché</option>
+                        <option value="retalhuleu">Retalhuleu</option>
+                        <option value="sacatepequez">Sacatepéquez</option>
+                        <option value="san_marcos">San Marcos</option>
+                        <option value="santa_rosa">Santa Rosa</option>
+                        <option value="solola">Sololá</option>
+                        <option value="suchitepequez">Suchitepéquez</option>
+                        <option value="totonicapan">Totonicapán</option>
+                        <option value="zacapa">Zacapa</option>
+                    </select>
+                </div>
+
+                <div class="actions-container">
+                    <a href="../index.html" class="volver-menu">← Volver al Menú</a>
+                </div>
+
+                <div class="resultado-box" id="infoDepto" style="display: none;"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/departamentos.js"></script>
+</body>
+</html>

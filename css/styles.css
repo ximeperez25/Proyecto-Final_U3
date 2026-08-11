@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+.hero {
+    background: linear-gradient(135deg, #1e293b, #334155); 
+    color: white;
+    text-align: center;
+    padding: 3.5rem 1rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.hero h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.5px;
+}
+
+.hero h2 {
+    font-size: 1.3rem;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+    opacity: 0.9;
+}
+
+.hero p {
+    font-size: 0.95rem;
+    opacity: 0.75;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px 3rem 20px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 1.5rem;
+}
+
+.card-content h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.card-content p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.card:nth-child(1) .btn-ingresar { background-color: #0077b6; }
+.card:nth-child(1) .btn-ingresar:hover { background-color: #03045e; }
+.card:nth-child(1) h3 { color: #0077b6; }
+
+.card:nth-child(2) .btn-ingresar { background-color: #b8860b; } 
+.card:nth-child(2) .btn-ingresar:hover { background-color: #8b5a2b; }
+.card:nth-child(2) h3 { color: #8b5a2b; }
+
+.card:nth-child(3) .btn-ingresar { background-color: #386641; } 
+.card:nth-child(3) .btn-ingresar:hover { background-color: #2a472e; }
+.card:nth-child(3) h3 { color: #386641; }
+
+.btn-ingresar {
+    display: inline-block;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: background-color 0.2s ease;
+}
+
+.app-card {
+    background: white;
+    max-width: 650px;
+    margin: 2rem auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.app-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.app-content {
+    padding: 2rem;
+}
+
+.app-content h2 {
+    font-size: 1.35rem;
+    margin-bottom: 0.5rem;
+}
+
+.app-content p {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 1.2rem;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.form-group input, 
+.form-group select {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+button.btn-calcular {
+    color: white;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.actions-container {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.volver-menu {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.volver-menu:hover {
+    text-decoration: underline;
+}
+
+.resultado-box {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+}
+
+.res-item {
+    background: #f8f9fa;
+    border: 1px solid #e2e8f0;
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.res-item strong {
+    color: #4a5568;
+}
+
+.res-recomendacion {
+    background: #fff;
+    border: 2px dashed #cbd5e1;
+    padding: 1rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: #475569;
+    margin-top: 0.5rem;
+}
+
+body.tema-agua .app-card img { border-bottom: 4px solid #0077b6; }
+body.tema-agua .app-content h2 { color: #0077b6; }
+body.tema-agua .btn-calcular { background-color: #0077b6; }
+body.tema-agua .btn-calcular:hover { background-color: #03045e; }
+body.tema-agua .volver-menu { color: #0077b6; }
+body.tema-agua .res-item { border-left: 4px solid #0077b6; }
+
+body.tema-guatemala .app-card img { border-bottom: 4px solid #b8860b; }
+body.tema-guatemala .app-content h2 { color: #8b5a2b; }
+body.tema-guatemala .btn-calcular { background-color: #b8860b; }
+body.tema-guatemala .btn-calcular:hover { background-color: #8b5a2b; }
+body.tema-guatemala .volver-menu { color: #8b5a2b; }
+body.tema-guatemala .res-item { border-left: 4px solid #b8860b; }
+
+body.tema-reforestacion .app-card img { border-bottom: 4px solid #386641; }
+body.tema-reforestacion .app-content h2 { color: #386641; }
+body.tema-reforestacion .btn-calcular { background-color: #386641; }
+body.tema-reforestacion .btn-calcular:hover { background-color: #2a472e; }
+body.tema-reforestacion .volver-menu { color: #386641; }
+body.tema-reforestacion .res-item { border-left: 4px solid #386641; }

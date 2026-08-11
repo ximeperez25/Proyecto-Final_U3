@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Consumo de Agua</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="tema-agua">
+
+    <main class="container">
+        <div class="app-card">
+            <img src="../img/lago.jpg" alt="Consumo de Agua">
+            
+            <div class="app-content">
+                <h2>Sistema Inteligente para Calcular el Consumo de Agua</h2>
+                <p>Estima el consumo diario, semanal y mensual de tu hogar.</p>
+                
+                <div class="form-group" style="margin-top: 1rem;">
+                    <label for="personas">Número de personas:</label>
+                    <input type="number" id="personas" min="1" placeholder="Ej. 4">
+                </div>
+                
+                <div class="form-group">
+                    <label for="litros">Litros consumidos por persona al día:</label>
+                    <input type="number" id="litros" min="1" placeholder="Ej. 100">
+                </div>
+
+                <div class="actions-container">
+                    <button class="btn-calcular" id="btnAgua">Calcular Consumo</button>
+                    <a href="../index.html" class="volver-menu">← Volver al Menú</a>
+                </div>
+
+                <div class="resultado-box" id="resultadoAgua" style="display: none;"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/agua.js"></script>
+</body>
+</html>
